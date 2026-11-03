@@ -1,0 +1,8 @@
+data/raw/
+data/processed/
+.Rproj.user/
+.Rhistory
+.RData
+.Renviron
+scratch.R
+.vscode/
